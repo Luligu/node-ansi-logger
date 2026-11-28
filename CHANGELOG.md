@@ -23,7 +23,7 @@ If you like this project and find it useful, please consider giving it a star on
 
 ---
 
-## [3.3.3] - Dev branch
+## [3.3.3] - 2026-11-28
 
 ### Added
 
