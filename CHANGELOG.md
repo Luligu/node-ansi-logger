@@ -29,6 +29,21 @@ If you like this project and find it useful, please consider giving it a star on
 
 - [logger]: Add the `yy` (2-digit year) and `SSS` (milliseconds) tokens to the custom timestamp format (e.g. `yy-MM-dd HH:mm:ss.SSS`).
 
+### Changed
+
+- [package]: Bump `@types/node` to v.26.6.11.
+- [package]: Bump `@vitest/coverage-v8` to v.5.1.2.
+- [package]: Bump `oxfmt` to v.0.80.0.
+- [package]: Bump `oxlint` to v.1.95.0.
+- [package]: Bump `oxlint-tsgolint` to v.7.0.2009.
+- [package]: Bump `vitest` to v.5.1.2.
+- [config]: Update `.oxlintrc.json` to v.1.2.1.
+- [agents]: Update `AGENTS.md` to v.1.0.12.
+- [config]: Update `SHARED-AGENTS.md` to v.1.0.0.
+- [scripts]: Update `scripts/downloads.mjs` and `scripts/prepublish-clean.mjs` to v.2.2.1.
+- [config]: Add `.github/agents/matterbridge-no-delegate.agent.md`.
+- [config]: Add `.github/agents/matterbridge-orchestrator.agent.md`.
+
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
 ## [3.3.2] - 2026-11-13
