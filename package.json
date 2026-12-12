@@ -86,10 +86,10 @@
     "prepublishOnly": "npm run cleanBuildProduction && node scripts/prepublish-clean.mjs && npm install --no-fund --no-audit --omit=dev && npm shrinkwrap --omit=dev"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
     "vitest": "5.1.2"

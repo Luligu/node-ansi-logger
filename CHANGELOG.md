@@ -25,6 +25,21 @@ If you like this project and find it useful, please consider giving it a star on
 
 ## [3.3.4] - Dev branch
 
+### Changed
+
+- [package]: Bump `@types/node` to v.26.6.12.
+- [package]: Bump `oxfmt` to v.0.82.0.
+- [package]: Bump `oxlint` to v.1.97.0.
+- [agents]: Update `.agents/README.md` to v.1.0.7.
+- [config]: Update `.github/agents/matterbridge-no-delegate.agent.md` to v.1.0.0.
+- [config]: Update `.github/agents/matterbridge-orchestrator.agent.md` to v.1.0.1.
+- [vscode]: Update `.vscode/settings.json` to v.1.0.22.
+- [agents]: Update `AGENTS.md` to v.1.0.15.
+- [config]: Update `SHARED-AGENTS.md` to v.1.0.1.
+- [scripts]: Update `scripts/downloads.mjs` to v.2.3.0.
+- [workflows]: Add `.github/workflows/badges.yml`.
+- [scripts]: Add `scripts/badges.mjs` v.1.0.1.
+
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
 ## [3.3.3] - 2026-11-28
